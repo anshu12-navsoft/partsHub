@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795699469178",
+    "project_id": "partshub-5b227",
+    "storage_bucket": "partshub-5b227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795699469178:android:9cc6e6953fe13d3c8794c3",
+        "android_client_info": {
+          "package_name": "com.example.partshub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASncNZpIEA8QzmMC52EZQqJC9oRSQbAsQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
